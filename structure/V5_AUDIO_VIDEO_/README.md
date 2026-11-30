@@ -24,7 +24,7 @@ Each numbered STL represents one instance from the source project. Print each se
 
 1. Import the required STLs into your slicer in millimeters at 100% scale. Check the orientation and place each part on the build plate before slicing.
 2. Use TPU for parts marked `TPU`. Refer to the [3MF plate guide](../../3DManufacturingFormat/README.md) for the nine build plates and any part-specific slicing settings. Check the fit of the face parts against the hardware in your kit before printing the full set.
-3. Follow your kit’s instructions for installing and wiring the audio and video modules and setting up their software. For the base robot, use the official hardware references. [Assembly guide](../../Assembly_Guide.pdf) · [Bill of materials](../../BOM.md)
+3. Follow your kit’s instructions for installing and wiring the audio and video modules and setting up their software. For the base robot, use the official hardware references. [Assembly guide](https://wiki.xgorobot.com/kb/the-xgo-series-robot/models/duck) · [Bill of materials](../../BOM.md)
 
 ## Credits
 

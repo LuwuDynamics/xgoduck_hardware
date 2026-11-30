@@ -132,7 +132,7 @@ The maintainer must identify the actual pack and compatible charger, then verify
 
 The local beta 3MF saves PLA presets for rigid parts on an A1 with a 0.4 mm nozzle and 0.2 mm layer height. That is a saved configuration, not a completed print-validation result. Explicit `_tpu` parts require a separately matched TPU setup; grade/hardness and material quantities are not yet provided. See [PRINTING.md](PRINTING.md).
 
-For assembly, prepare screwdrivers matching the confirmed drives, a multimeter, a stable robot support and a USB data cable suitable for your Uno Q setup. The assembly guide includes an adhesive step; adhesive type and quantity must be selected for the actual printed materials and validated joint. These are preparation requirements, not additions with invented quantities to the source BOM.
+For assembly, prepare screwdrivers matching the confirmed drives, a multimeter, a stable robot support and a USB data cable suitable for your Uno Q setup. The [assembly guide](https://wiki.xgorobot.com/kb/the-xgo-series-robot/models/duck) includes an adhesive step; adhesive type and quantity must be selected for the actual printed materials and validated joint. These are preparation requirements, not additions with invented quantities to the source BOM.
 
 ## Budget and source record
 

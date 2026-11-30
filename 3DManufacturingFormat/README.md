@@ -53,4 +53,4 @@ Each project has nine saved plates. The two enclosure plates are alternatives, n
 
 **V2 and V5 identify robot structure versions. V1 and V1.1 in the enclosure labels identify PCB revisions.** Choose the enclosure that matches your [board](../PCBA/); you do not need to print both enclosure plates.
 
-See the [printing inventory](../docs/PRINTING.md) for individual parts and the [assembly guide](../Assembly_Guide.pdf) for assembly.
+See the [printing inventory](../docs/PRINTING.md) for individual parts and the [assembly guide](https://wiki.xgorobot.com/kb/the-xgo-series-robot/models/duck) for assembly.

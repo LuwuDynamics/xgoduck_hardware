@@ -2,7 +2,7 @@
 
 [Project](../readme.md) · [BOM](BOM.md) · [Print inventory](PRINTING.md) · [Troubleshooting](TROUBLESHOOTING.md)
 
-Use this guide alongside the [25-page assembly PDF](../Assembly_Guide.pdf). The PDF's photographs determine orientations and cable routing. The sequence below adds preparation and inspection checkpoints; it does not invent missing torque values, connector polarity or mechanical-zero drawings.
+Use this checklist alongside the [XGO-Duck Wiki](https://wiki.xgorobot.com/kb/the-xgo-series-robot/models/duck). Follow its assembly illustrations and wiring instructions for your hardware version. The sequence below adds preparation and inspection checkpoints.
 
 ## 1. Establish a matched build
 
@@ -14,26 +14,16 @@ Inspect the assembled expansion board against the files for its revision, includ
 
 Deploy the [runtime](https://github.com/LuwuDynamics/xgoduck_runtime_arduino) on Uno Q before configuring servos. Connect **one servo at a time**. In Servo setup, assign unique IDs 10–14, 20–24 and 30–34, center at raw 2047, then write stored gains according to the runtime guide. Label each servo. Duplicate IDs can receive the same write.
 
-## 3. Follow the assembly drawings
+## 3. Follow the Wiki assembly instructions
 
-| PDF pages | Focus and checks |
-| --- | --- |
-| 1 | Servo ID placement. Match physical labels to the photos before installing. |
-| 2 | Secondary shafts: retain on IDs 30 and 31. Removal on 10, 20 and 32 is optional per the guide. Do not remove the output shafts. |
-| 3–5 | Initial structure and cable routing. Page 3 explicitly delays screw installation. Follow the pictured sequence. |
-| 6–10 | Leg assembly. Connect cables before the indicated joints become enclosed; left/right orientations differ on page 8. |
-| 11–15 | Feet and sole assembly. Page 11 calls out the 10 × 15 × 3 bearing and M2.5 × 6 screw; page 14 also calls out M2.5 × 6. Check the TPU sole direction on page 15. |
-| 16–20 | Head/neck mechanism around IDs 32–34. Connect the bottom cables before closing the assembly on page 17. |
-| 21 | Adhesive operation shown in the drawing. Adhesive type/cure time are not specified; confirm material compatibility. |
-| 22–23 | IDs 30/31 and the M3 × 16 screw locations. |
-| 24–25 | Follow final pictured assembly and inspect the completed routing. |
+Open the [XGO-Duck Wiki](https://wiki.xgorobot.com/kb/the-xgo-series-robot/models/duck) and follow the servo setup and robot assembly/audio-video wiring sections in order. Use the illustrated steps for component orientation, servo placement, fasteners and cable routing.
 
 Before closing each section, check that the harness cannot be pinched and has slack through the intended movement. Compare mirrored parts to the photos; do not assume left and right mountings are identical. Do not force printed bearing seats or infer tightening torque from screw size.
 
 ## 4. Inspect before enabling motion
 
 - All 15 unique IDs answer; the mouth is ID 34.
-- Mechanical assembly matches the PDF and cables clear the joints.
+- Mechanical assembly matches the Wiki instructions and cables clear the joints.
 - Polarity and supply limits have been confirmed from the matched hardware revision.
 - The robot is supported with joints clear of hands and obstructions.
 - The runtime reports fresh MCU feedback and a working IMU.

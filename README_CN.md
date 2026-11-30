@@ -12,7 +12,7 @@
 
 基于 Arduino UNO Q 和 15 个串行总线舵机的可 3D 打印双足机器人。
 
-[装配指南](Assembly_Guide.pdf) · [物料清单](BOM.md) · [运行时](https://github.com/LuwuDynamics/xgoduck_runtime_arduino) · [训练](https://github.com/LuwuDynamics/xgoduck_rl)
+[装配指南](https://wiki.xgorobot.com/xgo/kb/xgo-duck) · [物料清单](BOM.md) · [运行时](https://github.com/LuwuDynamics/xgoduck_runtime_arduino) · [训练](https://github.com/LuwuDynamics/xgoduck_rl)
 
 <img src="media/xgo-duck-somersault.webp" alt="鸭形双足机器人完成一次翻滚的循环动图" width="540">
 
@@ -142,15 +142,7 @@ flowchart TD
 
 ### 3. 设置舵机并装配
 
-按照[运行时设置说明](https://github.com/LuwuDynamics/xgoduck_runtime_arduino#first-time-servo-setup)配置各舵机的 ID 和中心位置，再按照 [Assembly_Guide.pdf](Assembly_Guide.pdf) 进行装配。
-
-| 装配参考 | 内容 |
-| --- | --- |
-| 第 1 页 | 舵机 ID 分布 |
-| 第 2–5 页 | 输出轴准备、初始结构和走线 |
-| 第 6–15 页 | 腿部、脚部和脚底 |
-| 第 16–23 页 | 头部和颈部机构 |
-| 第 24–25 页 | 最终装配 |
+按照[运行时设置说明](https://github.com/LuwuDynamics/xgoduck_runtime_arduino#first-time-servo-setup)配置各舵机的 ID 和中心位置，再按照 [XGO-Duck 知识库](https://wiki.xgorobot.com/xgo/kb/xgo-duck)进行装配和接线。最新图解见其中的舵机设置、整机装配与标定章节。
 
 [制作指南](docs/BUILD_GUIDE.md)补充了准备与检查步骤。每次只配置一个舵机，标明 ID，并为各关节整个运动范围内的线缆活动留出空间。
 
@@ -164,7 +156,7 @@ flowchart TD
 
 | 路径 | 内容 |
 | --- | --- |
-| [Assembly_Guide.pdf](Assembly_Guide.pdf) | 25 页图解装配参考 |
+| [XGO-Duck 知识库](https://wiki.xgorobot.com/xgo/kb/xgo-duck) | 在线装配与使用指南 |
 | [BOM.md](BOM.md) | 整机采购清单、供应商链接和电池接头参考图 |
 | [structure/V2_STANDARD_/](structure/V2_STANDARD_/) · [structure/V5_AUDIO_VIDEO_/](structure/V5_AUDIO_VIDEO_/) | 分开的普通版与音视频版 STL，附中英文说明 |
 | [V1.1 原理图](PCBA/ArduinoUnoQV1.1.SchDoc) | Altium 原理图源文件 |

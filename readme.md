@@ -12,7 +12,7 @@ Board charging and troubleshooting: [English](PCBA/README.md) · [简体中文](
 
 A 3D-printable biped robot built around Arduino UNO Q and 15 serial servos.
 
-[Assembly guide](Assembly_Guide.pdf) · [Bill of materials](BOM.md) · [Runtime](https://github.com/LuwuDynamics/xgoduck_runtime_arduino) · [Training](https://github.com/LuwuDynamics/xgoduck_rl)
+[Assembly guide](https://wiki.xgorobot.com/kb/the-xgo-series-robot/models/duck) · [Bill of materials](BOM.md) · [Runtime](https://github.com/LuwuDynamics/xgoduck_runtime_arduino) · [Training](https://github.com/LuwuDynamics/xgoduck_rl)
 
 <img src="media/xgo-duck-somersault.webp" alt="A duck-shaped biped robot performing a somersault in a looping animation" width="540">
 
@@ -147,15 +147,7 @@ The optional roller-skate parts are already included in each version folder: two
 
 ### 3. Configure servos and assemble
 
-Prepare each servo's ID and center position using the [runtime setup instructions](https://github.com/LuwuDynamics/xgoduck_runtime_arduino#first-time-servo-setup), then follow [Assembly_Guide.pdf](Assembly_Guide.pdf).
-
-| Assembly reference | Focus |
-| --- | --- |
-| Page 1 | Servo ID placement |
-| Pages 2–5 | Shaft preparation, initial structure and cable routing |
-| Pages 6–15 | Legs, feet and soles |
-| Pages 16–23 | Head and neck mechanisms |
-| Pages 24–25 | Final assembly |
+Prepare each servo's ID and center position using the [runtime setup instructions](https://github.com/LuwuDynamics/xgoduck_runtime_arduino#first-time-servo-setup), then follow the [XGO-Duck Wiki](https://wiki.xgorobot.com/kb/the-xgo-series-robot/models/duck) for assembly and wiring. Use its servo setup, robot assembly and calibration sections for the current illustrated instructions.
 
 The [build guide](docs/BUILD_GUIDE.md) adds preparation and inspection checkpoints. Configure one servo at a time, label its ID, and leave cable clearance through each joint's movement.
 
@@ -169,7 +161,7 @@ The runtime includes **walk, get-up and pick policies**, plus separate mouth con
 
 | Path | Contents |
 | --- | --- |
-| [Assembly_Guide.pdf](Assembly_Guide.pdf) | 25-page illustrated assembly reference |
+| [XGO-Duck Wiki](https://wiki.xgorobot.com/kb/the-xgo-series-robot/models/duck) | Online assembly and setup documentation |
 | [BOM.md](BOM.md) | Whole-robot purchasing list, supplier links and battery reference image |
 | [structure/V2_STANDARD_/](structure/V2_STANDARD_/) · [structure/V5_AUDIO_VIDEO_/](structure/V5_AUDIO_VIDEO_/) | Separate standard and audio/video STL sets, with bilingual guides |
 | [V1.1 schematic](PCBA/ArduinoUnoQV1.1.SchDoc) | Altium schematic source |

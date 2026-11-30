@@ -53,4 +53,4 @@
 
 **V2、V5 是机器人结构版本，外壳名称中的 V1、V1.1 是 PCB 板卡版本。**请按实际[板卡](../PCBA/)选择外壳，无需同时打印两种外壳盘。
 
-单个零件信息见[打印清单](../docs/PRINTING.md)，装配方法见[装配指南](../Assembly_Guide.pdf)。
+单个零件信息见[打印清单](../docs/PRINTING.md)，装配方法见[装配指南](https://wiki.xgorobot.com/xgo/kb/xgo-duck)。

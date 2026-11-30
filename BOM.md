@@ -1,6 +1,6 @@
 # XGO-Duck Bill of Materials
 
-[Project overview](readme.md) · [Assembly guide](Assembly_Guide.pdf) · [Component specifications](docs/BOM.md)
+[Project overview](readme.md) · [Assembly guide](https://wiki.xgorobot.com/kb/the-xgo-series-robot/models/duck) · [Component specifications](docs/BOM.md)
 
 Parts and purchasing quantities for one XGO-Duck build, initially transcribed from the robot BOM in Git commit `80be3e2`. The maintainer corrected the fastener descriptions for items 7–9 on 2026-10-10. Quantities now include the optional roller skates: 4 additional M2 × 6 screws and 8 additional 10 × 15 × 3 mm bearings. Battery requirements are preserved from the original workbook. A dash means no individual purchase link was supplied.
 
@@ -48,7 +48,7 @@ Original workbook image accompanying the battery entry. Confirm the mating conne
 
 ## Build notes
 
-- Quantities are the original purchasing quantities plus the roller-skate additions shown for items 7 and 10. The item 7–9 descriptions reflect the maintainer's 2026-10-10 correction. Follow the [assembly guide](Assembly_Guide.pdf) for installation.
+- Quantities are the original purchasing quantities plus the roller-skate additions shown for items 7 and 10. The item 7–9 descriptions reflect the maintainer's 2026-10-10 correction. Follow the [assembly guide](https://wiki.xgorobot.com/kb/the-xgo-series-robot/models/duck) for installation.
 - The battery label and requirements above reproduce the source. Exact pack configuration, compatible charger and polarity require confirmation; see the [battery specification notes](docs/BOM.md#battery-and-charger-specification-still-to-be-finalized).
 - Printed parts are available in [structure/](structure/), with a separate [printing inventory](docs/PRINTING.md).
 - The [V1.1 PCB manufacturing BOM](PCBA/BOM/ArduinoUnoQV1.1.xlsx) lists components for making the expansion board. Those components are already included when using a finished board.
